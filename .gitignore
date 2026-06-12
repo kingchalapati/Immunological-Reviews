@@ -1,0 +1,5 @@
+*.csv
+*.pkl
+*.pdf
+*.png
+.ipynb_checkpoints/
